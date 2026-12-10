@@ -123,14 +123,6 @@ ecommerce-adventureworks/
 
 ---
 
-## Posibles mejoras
-
-- Dashboard en Power BI conectado a las vistas del esquema `ecom`.
-- Análisis de cohortes de retención de clientes.
-- Margen histórico exacto usando `ProductCostHistory`.
-
----
-
 ## Autor
 
-**_Tu nombre_** · [LinkedIn](https://www.linkedin.com/in/pedrorojas97/) · [GitHub](https://github.com/Pedrotomasrojas97/)
+**Pedro Rojas** · [LinkedIn](https://www.linkedin.com/in/pedrorojas97/) · [GitHub](https://github.com/Pedrotomasrojas97/)
