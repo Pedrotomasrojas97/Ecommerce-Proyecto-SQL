@@ -99,11 +99,11 @@ ecommerce-adventureworks/
 
 **Reporte mensual**
 
-![Reporte mensual](imagenes/reporte_mensual.png)
+![Reporte mensual](imagenes/reporte_mensual.png)]
 
 **Segmentación de clientes (RFM)**
 
-![Segmentación RFM](imagenes/segmentacion_rfm.png)
+![Segmentación RFM](imagenes/segmentacion_rfm.png)]
 
 ## Hallazgos principales
 
