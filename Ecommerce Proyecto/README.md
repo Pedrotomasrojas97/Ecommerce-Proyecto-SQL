@@ -133,4 +133,4 @@ ecommerce-adventureworks/
 
 ## Autor
 
-**_Tu nombre_** · [LinkedIn](https://www.linkedin.com/in/pedrorojas97/) · [GitHub](https://github.com/Pedrotomasrojas97/)
+**Pedro Rojas** · [LinkedIn](https://www.linkedin.com/in/pedrorojas97/) · [GitHub](https://github.com/Pedrotomasrojas97/)
